@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Kelas</title>
+    <link rel="stylesheet" href="kelas.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+<header>
+    <nav class="navbar">
+        <div class="logo">Kelas RA1</div>
+        <div class="menu-toggle" id="menuToggle">☰</div>
+        <script>
+            document.getElementById('menuToggle').addEventListener('click', function() {
+                document.getElementById('navMenu').classList.toggle('active');
+            });
+        </script>
+
+        <ul id="navMenu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#schedule">Jadwal</a></li>
+            <li><a href="#struktur">Struktur</a></li>
+            <li><a href="#anggota">Anggota</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+
+    
+    <section id="home" class="hero">
+        <h1>Selamat Datang di Kelas RA1</h1>
+        <p class="subtitle">Bersama membangun masa depan teknologi</p>
+        <p><h3>Rekayasa Perangkat Lunak</h3></p>
+        <button class="cta">Jelajahi Jadwal</button>
+    </section>
+    
+    <section id="schedule" class="content">
+        <h2>Jadwal Matkul</h2>
+        <table>
+            <tr style="color: black;"><th>Hari</th><th>Jam</th><th>Matkul</th><th>Dosen</th><th>Ruangan</th></tr>
+            <tr><td>Senin</td><td>07:00 am. <br>15:30 pm.</td><td>basis data <br>bahasa indonesia</td><td>FERRYY MIRANTO, S.Kom, M.Si <br>NDA ITA UTAMI, S.S, M.Li</td><td>AA.12</td></tr>
+            <tr><td>Selasa</td><td>13:00 pm.</td><td>requement engginering</td><td>ABDUL WAHID, S.Kom, M.Kom</td><td>AA.7</td></tr>
+            <tr><td>Rabu</td><td>07:00 am. <br>13:00 pm.</td><td>algoritma pemrograman <br>pengantar RPL</td><td>M FAIZ FIRDAUS, S.Kom, M.Kom <br>IQBAL SABILIRRASYAD, S.ST, M.Tr.Com</td><td>AA.1</td></tr>
+            <tr><td>Kamis</td><td>09:30 am.</td><td>metode numerik</td><td>IQBAL SABILIRRASYAD, S.ST, M.Tr.Com</td><td>AA.11</td></tr>
+            <tr><td>Jumat</td><td>13:30 pm</td><td>bahasa inggris </td><td>UMI LAILATUL ZAHRO, S.Pd, M.Pd</td><td>AA.9</td></tr>
+            <!-- Tambahkan baris lainnya sesuai jadwal sebelumnya -->
+        </table>
+        <p>NB:Jadwal yang sudah tertera tidak akan berubah-ubah, hanya waktu terkadangan berubah tergantung dosen nya.</p>
+    </section>
+
+    <section id="struktur" class="content cards-section">
+        <h2>Struktur Kelas</h2>
+        <div class="card-grid">
+            <article class="card">
+                <img src="asset/romzi.jpg" alt="Foto Ketua Kelas">
+                <h3>Romzi Muzitta Da'wah</h3>
+                <p>ID:25071069</p>
+                <p>Ketua Kelas</p>
+            </article>
+            <article class="card">
+                <img src="asset/yogi.jpeg" alt="Foto Wakil Ketua">
+                <h3>Yogi</h3>
+                <p>ID: RPL-002</p>
+                <p>Wakil Ketua</p>
+            </article>
+            <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Sekretaris">
+                <h3>Siti Lestari</h3>
+                <p>ID: RPL-003</p>
+                <p>Sekretaris</p>
+            </article>
+            <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Bendahara">
+                <h3>Andi Pratama</h3>
+                <p>ID: RPL-004</p>
+                <p>Bendahara</p>
+            </article>
+            
+        </div>
+    </section>
+
+    <section id="anggota" class="content cards-section">
+        <h2>Anggota Kelas</h2>
+        <div class="card-grid">
+            <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 1">
+                <h3>Dewi Ananda</h3>
+                <p>ID: RPL-005</p>
+            </article>
+            <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 2">
+                <h3>Fajar Setiawan</h3>
+                <p>ID: RPL-006</p>
+            </article>
+            <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 3">
+                <h3>Lina Oktavia</h3>
+                <p>ID: RPL-007</p>
+            </article>
+            <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
+                <h3>Rafi Ramadhan</h3>
+                <p>ID: RPL-008</p>
+            </article>
+             <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
+                <h3>Rafi Ramadhan</h3>
+                <p>ID: RPL-008</p>
+            </article>
+             <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
+                <h3>Rafi Ramadhan</h3>
+                <p>ID: RPL-008</p>
+            </article>
+             <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
+                <h3>Rafi Ramadhan</h3>
+                <p>ID: RPL-008</p>
+            </article>
+             <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
+                <h3>Rafi Ramadhan</h3>
+                <p>ID: RPL-008</p>
+            </article>
+             <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
+                <h3>Rafi Ramadhan</h3>
+                <p>ID: RPL-008</p>
+            </article>
+             <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
+                <h3>Rafi Ramadhan</h3>
+                <p>ID: RPL-008</p>
+            </article>
+             <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
+                <h3>Rafi Ramadhan</h3>
+                <p>ID: RPL-008</p>
+            </article>
+             <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
+                <h3>Rafi Ramadhan</h3>
+                <p>ID: RPL-008</p>
+            </article>
+             <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
+                <h3>Rafi Ramadhan</h3>
+                <p>ID: RPL-008</p>
+            </article>
+             <article class="card">
+                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
+                <h3>Rafi Ramadhan</h3>
+                <p>ID: RPL-008</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="contact" class="content">
+        <h2>contact us</h2>
+        <p>Email: kelasrpl@gmail.com</p>
+        <p>Telepon: 123-456-7890</p>
+        <p>Instagram: @kelasrpl</p>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 kelas rakayasa perangkat lunak.</p>
+    </footer>
+    
+    <script src="script.js"></script> <!-- Opsional untuk interaktivitas -->
+</body>
+</html>

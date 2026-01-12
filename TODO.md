@@ -1,0 +1,2 @@
+- [x] Reorder CSS rules in 'css/kelas.css' to match the order of elements in 'html/index.html'
+- [x] Remove the duplicate .content h2 rule at the end
