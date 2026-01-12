@@ -1,6 +1,6 @@
-const toggle = document.getElementById("menuToggle");
-const navMenu = document.getElementById("navMenu");
+const menu = document.querySelector('#mobile-menu');
+const menuLinks = document.querySelector('.nav-links');
 
-toggle.addEventListener("click", () => {
-    navMenu.classList.toggle("active");
+menu.addEventListener('click', function() {
+  menuLinks.classList.toggle('active');
 });

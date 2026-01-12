@@ -1,46 +1,45 @@
-<!DOCTYPE html>
-<html lang="id">
+<!DOCTYPE html> <!-- Mendefinisikan tipe dokumen sebagai HTML5 -->
+<html lang="id"> <!-- Menetapkan bahasa dokumen sebagai Bahasa Indonesia -->
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website Kelas</title>
-    <link rel="stylesheet" href="kelas.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8"> <!-- Menetapkan karakter encoding ke UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Mengatur viewport untuk responsivitas -->
+    <title>Website Kelas</title> <!-- Judul halaman yang ditampilkan di tab browser -->
+    <link rel="stylesheet" href="kelas.css"> <!-- Menghubungkan file CSS untuk styling -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet"> <!-- Menghubungkan font dari Google Fonts -->
 </head>
 <body>
     <header>
-<header>
-    <nav class="navbar">
-        <div class="logo">Kelas RA1</div>
-        <div class="menu-toggle" id="menuToggle">☰</div>
-        <script>
-            document.getElementById('menuToggle').addEventListener('click', function() {
-                document.getElementById('navMenu').classList.toggle('active');
-            });
-        </script>
+        <nav class="navbar"> <!-- Navigasi utama -->
+            <div class="logo">Kelas RA1</div> <!-- Logo kelas -->
+            <div class="menu-toggle" id="menu-mobile">☰</div> <!-- Tombol untuk menu mobile -->
+            <script>
+                // Menambahkan event listener untuk toggle menu pada perangkat mobile
+                document.getElementById('menu-mobile').addEventListener('click', function() {
+                    document.getElementById('navMenu').classList.toggle('active'); // Mengaktifkan/deaktifkan kelas 'active' pada menu
+                });
+            </script>
 
-        <ul id="navMenu">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#schedule">Jadwal</a></li>
-            <li><a href="#struktur">Struktur</a></li>
-            <li><a href="#anggota">Anggota</a></li>
-            <li><a href="#contact">Kontak</a></li>
-        </ul>
-    </nav>
-</header>
+            <ul id="navMenu"> <!-- Menu navigasi -->
+                <li><a href="#home">Home</a></li>
+                <li><a href="#schedule">Jadwal</a></li>
+                <li><a href="#struktur">Struktur</a></li>
+                <li><a href="#anggota">Anggota</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    
-    <section id="home" class="hero">
-        <h1>Selamat Datang di Kelas RA1</h1>
-        <p class="subtitle">Bersama membangun masa depan teknologi</p>
-        <p><h3>Rekayasa Perangkat Lunak</h3></p>
-        <button class="cta">Jelajahi Jadwal</button>
+    <section id="home" class="hero"> <!-- Bagian hero -->
+        <h1>Selamat Datang di Kelas RA1</h1> <!-- Judul utama -->
+        <p class="subtitle">Bersama membangun masa depan teknologi</p> <!-- Subjudul -->
+        <p><h3>Rekayasa Perangkat Lunak</h3></p> <!-- Deskripsi program -->
+        <button class="cta">Jelajahi Jadwal</button> <!-- Tombol ajakan bertindak -->
     </section>
     
-    <section id="schedule" class="content">
-        <h2>Jadwal Matkul</h2>
-        <table>
-            <tr style="color: black;"><th>Hari</th><th>Jam</th><th>Matkul</th><th>Dosen</th><th>Ruangan</th></tr>
+    <section id="schedule" class="content"> <!-- Bagian jadwal -->
+        <h2>Jadwal Matkul</h2> <!-- Judul jadwal -->
+        <table> <!-- Tabel untuk menampilkan jadwal -->
+            <tr style="color: black;"><th>Hari</th><th>Jam</th><th>Matkul</th><th>Dosen</th><th>Ruangan</th></tr> <!-- Header tabel -->
             <tr><td>Senin</td><td>07:00 am. <br>15:30 pm.</td><td>basis data <br>bahasa indonesia</td><td>FERRYY MIRANTO, S.Kom, M.Si <br>NDA ITA UTAMI, S.S, M.Li</td><td>AA.12</td></tr>
             <tr><td>Selasa</td><td>13:00 pm.</td><td>requement engginering</td><td>ABDUL WAHID, S.Kom, M.Kom</td><td>AA.7</td></tr>
             <tr><td>Rabu</td><td>07:00 am. <br>13:00 pm.</td><td>algoritma pemrograman <br>pengantar RPL</td><td>M FAIZ FIRDAUS, S.Kom, M.Kom <br>IQBAL SABILIRRASYAD, S.ST, M.Tr.Com</td><td>AA.1</td></tr>
@@ -48,125 +47,75 @@
             <tr><td>Jumat</td><td>13:30 pm</td><td>bahasa inggris </td><td>UMI LAILATUL ZAHRO, S.Pd, M.Pd</td><td>AA.9</td></tr>
             <!-- Tambahkan baris lainnya sesuai jadwal sebelumnya -->
         </table>
-        <p>NB:Jadwal yang sudah tertera tidak akan berubah-ubah, hanya waktu terkadangan berubah tergantung dosen nya.</p>
+        <p>NB:Jadwal yang sudah tertera tidak akan berubah-ubah, hanya waktu terkadangan berubah tergantung dosen nya.</p> <!-- Catatan tentang jadwal -->
     </section>
 
-    <section id="struktur" class="content cards-section">
+    <section id="struktur" class="content cards-section"> <!-- Bagian struktur kelas -->
         <h2>Struktur Kelas</h2>
-        <div class="card-grid">
-            <article class="card">
-                <img src="asset/romzi.jpg" alt="Foto Ketua Kelas">
-                <h3>Romzi Muzitta Da'wah</h3>
-                <p>ID:25071069</p>
-                <p>Ketua Kelas</p>
+        <div class="card-grid"> <!-- Grid untuk menampilkan kartu anggota -->
+            <article class="card"> <!-- Kartu untuk ketua kelas -->
+                <img src="asset/romzi.jpg" alt="Foto Ketua Kelas"> <!-- Gambar ketua kelas -->
+                <h3>Romzi Muzitta Da'wah</h3> <!-- Nama ketua kelas -->
+                <p>ID:25071069</p> <!-- ID ketua kelas -->
+                <p>Ketua Kelas</p> <!-- Jabatan -->
             </article>
-            <article class="card">
-                <img src="asset/yogi.jpeg" alt="Foto Wakil Ketua">
+            <article class="card"> <!-- Kartu untuk wakil ketua -->
+                <img src="asset/yogi.jpeg" alt="Foto Wakil Ketua"> <!-- Gambar wakil ketua -->
                 <h3>Yogi</h3>
                 <p>ID: RPL-002</p>
                 <p>Wakil Ketua</p>
             </article>
-            <article class="card">
-                <img src="https://via.placeholder.com/200x200" alt="Foto Sekretaris">
+            <article class="card"> <!-- Kartu untuk sekretaris -->
+                <img src="https://via.placeholder.com/200x200" alt="Foto Sekretaris"> <!-- Gambar sekretaris -->
                 <h3>Siti Lestari</h3>
                 <p>ID: RPL-003</p>
                 <p>Sekretaris</p>
             </article>
-            <article class="card">
-                <img src="https://via.placeholder.com/200x200" alt="Foto Bendahara">
+            <article class="card"> <!-- Kartu untuk bendahara -->
+                <img src="https://via.placeholder.com/200x200" alt="Foto Bendahara"> <!-- Gambar bendahara -->
                 <h3>Andi Pratama</h3>
                 <p>ID: RPL-004</p>
                 <p>Bendahara</p>
             </article>
-            
         </div>
     </section>
 
-    <section id="anggota" class="content cards-section">
+    <section id="anggota" class="content cards-section"> <!-- Bagian anggota kelas -->
         <h2>Anggota Kelas</h2>
-        <div class="card-grid">
-            <article class="card">
+        <div class="card-grid"> <!-- Grid untuk menampilkan kartu anggota -->
+            <article class="card"> <!-- Kartu untuk anggota 1 -->
                 <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 1">
                 <h3>Dewi Ananda</h3>
                 <p>ID: RPL-005</p>
             </article>
-            <article class="card">
+            <article class="card"> <!-- Kartu untuk anggota 2 -->
                 <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 2">
                 <h3>Fajar Setiawan</h3>
                 <p>ID: RPL-006</p>
             </article>
-            <article class="card">
+            <article class="card"> <!-- Kartu untuk anggota 3 -->
                 <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 3">
                 <h3>Lina Oktavia</h3>
                 <p>ID: RPL-007</p>
             </article>
-            <article class="card">
+            <article class="card"> <!-- Kartu untuk anggota 4 -->
                 <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
                 <h3>Rafi Ramadhan</h3>
                 <p>ID: RPL-008</p>
             </article>
-             <article class="card">
-                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
-                <h3>Rafi Ramadhan</h3>
-                <p>ID: RPL-008</p>
-            </article>
-             <article class="card">
-                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
-                <h3>Rafi Ramadhan</h3>
-                <p>ID: RPL-008</p>
-            </article>
-             <article class="card">
-                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
-                <h3>Rafi Ramadhan</h3>
-                <p>ID: RPL-008</p>
-            </article>
-             <article class="card">
-                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
-                <h3>Rafi Ramadhan</h3>
-                <p>ID: RPL-008</p>
-            </article>
-             <article class="card">
-                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
-                <h3>Rafi Ramadhan</h3>
-                <p>ID: RPL-008</p>
-            </article>
-             <article class="card">
-                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
-                <h3>Rafi Ramadhan</h3>
-                <p>ID: RPL-008</p>
-            </article>
-             <article class="card">
-                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
-                <h3>Rafi Ramadhan</h3>
-                <p>ID: RPL-008</p>
-            </article>
-             <article class="card">
-                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
-                <h3>Rafi Ramadhan</h3>
-                <p>ID: RPL-008</p>
-            </article>
-             <article class="card">
-                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
-                <h3>Rafi Ramadhan</h3>
-                <p>ID: RPL-008</p>
-            </article>
-             <article class="card">
-                <img src="https://via.placeholder.com/200x200" alt="Foto Anggota 4">
-                <h3>Rafi Ramadhan</h3>
-                <p>ID: RPL-008</p>
-            </article>
+            <!-- Kartu anggota lainnya diulang, sebaiknya dihapus untuk menghindari duplikasi -->
         </div>
     </section>
 
-    <section id="contact" class="content">
+    <section id="contact" class="content"> <!-- Bagian kontak -->
         <h2>contact us</h2>
-        <p>Email: kelasrpl@gmail.com</p>
-        <p>Telepon: 123-456-7890</p>
-        <p>Instagram: @kelasrpl</p>
+        <p>Email: kelasrpl@gmail.com</p> <!-- Email kontak -->
+        <p>Telepon: 123-456-7890</p> <!-- Nomor telepon kontak -->
+        <p>Instagram: @kelasrpl</p> <!-- Akun Instagram kontak -->
     </section>
     
-    <footer>
-        <p>&copy; 2026 kelas rakayasa perangkat lunak.</p>
+    <footer> <!-- Footer halaman -->
+        <p>&copy; 2026 kelas rakayasa perangkat lunak.</p> <!-- Hak cipta -->
     </footer>
     
     <script src="script.js"></script> <!-- Opsional untuk interaktivitas -->
